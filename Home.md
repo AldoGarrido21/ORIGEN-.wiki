@@ -1,1 +1,12 @@
-Welcome to the ORIGEN- wiki!
+[Origen](file:///C:/Users/aldoq/Desktop/Web/Origen/ORIGEN.html)
+[Nosotros](file:///C:/Users/aldoq/Desktop/Web/Origen/Nosotros.html)
+[Arcillas](file:///C:/Users/aldoq/Desktop/Web/Origen/Mascarillas.html)
+[Tipos de Piel](file:///C:/Users/aldoq/Desktop/Web/Origen/Tipos%20de%20Piel.html)
+[Atención al Cliente](file:///C:/Users/aldoq/Desktop/Web/Origen/Atenci%C3%B3n%20al%20cliente.html)
+[Iniciar Sesión](file:///C:/Users/aldoq/Desktop/Web/Origen/Iniciar%20sesi%C3%B3n.html)
+[Terminos y Condiciones](file:///C:/Users/aldoq/Desktop/Web/Origen/Terminos%20y%20Condiciones.html)
+[Información Corporativa](file:///C:/Users/aldoq/Desktop/Web/Origen/Informaci%C3%B3n%20coporativa.html)
+[Atención al Cliente](file:///C:/Users/aldoq/Desktop/Web/Origen/Atenci%C3%B3n%20al%20cliente.html)
+[Mascarilla Blanca](file:///C:/Users/aldoq/Desktop/Web/Origen/Mascarillas/Mascarillas-Blanca.html)
+[Mascarilla Negra](file:///C:/Users/aldoq/Desktop/Web/Origen/Mascarillas/Mascarillas-Negra.html)
+[Mascarilla Rosa](file:///C:/Users/aldoq/Desktop/Web/Origen/Mascarillas/Mascarillas-Rosa.html)
